@@ -55,7 +55,6 @@ tasks:
         - ~/.config/git
         - ~/.config/homebrew
         - ~/.config/zsh
-        - ~/willsawyerrrr.dev
     cmds:
       - for: { var: UNFOLD_DIRS }
         cmd: mkdir -p {{.ITEM}} && touch {{.ITEM}}/.stow-keep
