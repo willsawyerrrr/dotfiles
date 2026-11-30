@@ -11,8 +11,6 @@ tap "willsawyerrrr/tap", trusted: true
 brew "actionlint"
 # Code searching, linting, rewriting
 brew "ast-grep"
-# Per-project, per-directory shell environments
-brew "autoenv"
 # Official Amazon AWS command-line interface
 brew "awscli"
 # Bash Automated Testing System

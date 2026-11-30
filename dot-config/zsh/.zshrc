@@ -20,7 +20,6 @@ COMPLETION_WAITING_DOTS="%F{yellow}completing...%f"
 
 plugins=(
 	1password
-	autoenv
 	aws
 	docker
 	fzf
