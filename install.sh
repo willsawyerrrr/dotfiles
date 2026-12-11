@@ -13,7 +13,7 @@ if [[ ! -d $ZSH ]]; then
 fi
 
 if ! ( which brew >/dev/null ); then
-    NONINTERACTIVE=1 sh -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    sh -c "unset POSIXLY_CORRECT; $(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 fi
 
 if ! ( which cargo >/dev/null ); then
