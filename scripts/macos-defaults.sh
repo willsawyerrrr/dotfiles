@@ -73,6 +73,15 @@ defaults write com.apple.dock mru-spaces -bool false
 defaults write com.apple.spaces spans-displays -bool true
 
 ###############################################################################
+# Menu Bar
+###############################################################################
+
+# Always auto-hide the menu bar.
+defaults write com.apple.controlcenter AutoHideMenuBarOption 0
+# Hide the menu bar.
+defaults write "Apple Global Domain" _HIHideMenuBar 1
+
+###############################################################################
 # Apply changes
 ###############################################################################
 
