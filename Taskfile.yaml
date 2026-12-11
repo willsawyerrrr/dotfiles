@@ -4,7 +4,7 @@ version: "3"
 
 tasks:
   aerospace:gen:
-    cmd: python3 scripts/gen-aerospace-config.py
+    cmd: python scripts/gen-aerospace-config.py
     desc: Regenerate aerospace.toml from aerospace.source.toml
 
   brew:lock:
