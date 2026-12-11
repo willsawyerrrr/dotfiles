@@ -165,6 +165,7 @@ cask "claude-code@latest"
 cask "docker-desktop"
 # Utility for customizing which browser to start
 cask "finicky"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Web browser
 cask "google-chrome"
