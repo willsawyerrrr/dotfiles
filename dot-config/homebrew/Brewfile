@@ -129,8 +129,6 @@ brew "tree"
 brew "tree-sitter-cli"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
-# Command-line interface for Vercel
-brew "vercel"
 # Executes a program periodically, showing output fullscreen
 brew "watch"
 # Internet file retriever
@@ -202,6 +200,8 @@ cask "spotify"
 cask "tailscale-app"
 # Menu bar manager for Claude Code remote-control servers
 cask "willsawyerrrr/tap/tether", trusted: true
+# Command-line interface for Vercel
+cask "vercel"
 # VPN client for secure internet access and private browsing
 cask "windscribe"
 mas "1Password for Safari", id: 1569813296
