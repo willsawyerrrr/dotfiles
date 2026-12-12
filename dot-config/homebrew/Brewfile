@@ -33,6 +33,8 @@ brew "cliclick"
 brew "cloc"
 # Secure runtime for JavaScript and TypeScript
 brew "deno"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
 # Reference implementation for the Development Containers specification
 brew "devcontainer"
 # Command-line tool for DigitalOcean
