@@ -171,6 +171,8 @@ cask "finicky"
 cask "font-jetbrains-mono-nerd-font"
 # Web browser
 cask "google-chrome"
+# AI-powered notepad for meetings
+cask "granola"
 # GPU-based terminal emulator
 cask "kitty"
 # App to manage software development and track bugs
