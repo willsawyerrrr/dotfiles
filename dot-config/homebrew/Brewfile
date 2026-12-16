@@ -121,6 +121,8 @@ brew "ripgrep"
 brew "stow"
 # Opinionated Lua code formatter
 brew "stylua"
+# Postgres development platform
+brew "supabase"
 # User interface to the TELNET protocol
 brew "telnet"
 # OCR (Optical Character Recognition) engine
