@@ -47,6 +47,8 @@ brew "fd"
 brew "flyctl"
 # Command-line fuzzy finder written in Go
 brew "fzf"
+# CLI for managing Grafana Cloud resources
+brew "gcx"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
