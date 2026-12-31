@@ -32,6 +32,7 @@
 - Commits must end up signed (`commit.gpgsign=true`, SSH key). If git signing or a fetch/push fails because the SSH agent is unreachable or refusing ("agent refused operation", "communication with agent failed", "Permission denied (publickey)"), don't stop: finish the work, committing with `--no-gpg-sign`, and notify me on my phone (via a push notification) to unlock my machine. Then wait for the agent to become reachable, re-sign every unsigned commit (`git rebase --exec 'git commit --amend --no-edit -S' <base>`), and push. Never push unsigned commits.
 - Never include Linear issue IDs in code (e.g. comments, identifiers, strings). They belong in commit messages, branch names, and PR/Slack metadata, not in the code itself.
 - Convey Linear issue metadata (status, assignee, priority, estimate, labels, project, cycle, relations, etc.) through Linear's native issue attributes — never in the issue description. The description is for the substance of the issue only.
+- Record point-in-time findings on a Linear issue (e.g. "still blocked", a re-check's result) as a comment, never in the description. Leave the check's date out of the text; the comment's timestamp conveys it.
 - When creating a Notion document, always put the session UUID, project name, and (if set) session name in the header so I can navigate back to the originating Claude session when reviewing the doc later.
 
 ## Global config
