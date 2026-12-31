@@ -1,24 +1,24 @@
-[submodule "dracula/git"]
-	path = dracula/git
-	url = https://github.com/dracula/git.git
-[submodule "dracula/kitty"]
-	path = dracula/kitty
-	url = https://github.com/dracula/kitty.git
-[submodule "dracula/zsh"]
-	path = dracula/zsh
-	url = https://github.com/dracula/zsh.git
-[submodule "dracula/lazygit"]
-	path = dracula/lazygit
-	url = https://github.com/dracula/lazygit.git
-[submodule "dracula/bashtop"]
-	path = dracula/bashtop
-	url = https://github.com/dracula/bashtop.git
-[submodule "dracula/gitk"]
-	path = dracula/gitk
-	url = https://github.com/dracula/gitk.git
 [submodule "dot-config/todo-nvim/pack/vendor/start/dracula.nvim"]
 	path = dot-config/todo-nvim/pack/vendor/start/dracula.nvim
 	url = https://github.com/maxmx03/dracula.nvim.git
+[submodule "dracula/bashtop"]
+	path = dracula/bashtop
+	url = https://github.com/dracula/bashtop.git
+[submodule "dracula/git"]
+	path = dracula/git
+	url = https://github.com/dracula/git.git
+[submodule "dracula/gitk"]
+	path = dracula/gitk
+	url = https://github.com/dracula/gitk.git
+[submodule "dracula/kitty"]
+	path = dracula/kitty
+	url = https://github.com/dracula/kitty.git
+[submodule "dracula/lazygit"]
+	path = dracula/lazygit
+	url = https://github.com/dracula/lazygit.git
+[submodule "dracula/zsh"]
+	path = dracula/zsh
+	url = https://github.com/dracula/zsh.git
 [submodule "dracula/xcode"]
 	path = dracula/xcode
 	url = https://github.com/dracula/xcode.git
